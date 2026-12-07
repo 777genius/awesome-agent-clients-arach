@@ -951,6 +951,7 @@
 - [Loadout](https://github.com/elleryfamilia/loadout) — Equip the right context for the job — named context kits for AI coding agents, auto-equipped per stack, machine, or task *(★ 32, MIT)*
 - [ContextZip](https://github.com/jee599/contextzip) — ⚡ Cut Claude Code context 60-90%. Live stdout today, session-history compression coming v0.2 *(★ 26, drives Claude Code)*
 - [Unship](https://github.com/mbenhard/unship) — Compare UI, copy, and states in your app with your coding agent *(★ 21, MIT)*
+- [Universal Agent Plugins](https://github.com/777genius/universal-agent-plugins) — Cross-agent CLI and searchable directory for installing and maintaining Agent Plugins 1.0, Skills, and MCP across 20+ coding-agent clients, with portable project manifests and lockfiles.
 - [Agent Toolkit](https://github.com/ulises-jeremias/agent-toolkit) — 🛠️ Composable AI agent toolkit — skills, agents, loops, and MCP templates for Claude Code, Cursor, OpenCode, Copilot, Windsurf, and Pi *(★ 18, MIT, drives Claude Code, Copilot, Cursor, OpenCode, Pi, Windsurf)*
 - [schliff](https://github.com/Zandereins/schliff) — Deterministic quality scorer for AI agent instruction files — 8-dimension scoring with security, multi-format (SKILL.md, CLAUDE.md, .cursorrules,… *(★ 17, MIT, drives Cursor)*
 - [skillfold](https://github.com/byronxlg/skillfold) — Declarative skill manager for Claude Code and Codex. Declare skills in YAML, pin exact revisions in a lockfile, install them reproducibly into .claude/skills *(★ 13, MIT, drives Claude Code, Codex)*
